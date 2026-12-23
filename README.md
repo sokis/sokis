@@ -1,12 +1,8 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-    <img src="assets/header-light.svg" alt="撒子都学 — sokis" width="100%">
-  </picture>
+  <img src="assets/hero.svg" alt="撒子都学 — 创造新世界" width="100%">
 </p>
 
-写过脚手架，也做过代码搜索。  
+写过脚手架，做过代码搜索。  
 现在，在养一只羊。
 
 [小羯桌宠](https://github.com/sokis/open-capripet)
