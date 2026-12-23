@@ -4,9 +4,11 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/cover-dark.webp">
     <source media="(prefers-color-scheme: light)" srcset="assets/cover-light.webp">
-    <img src="assets/cover-light.webp" alt="撒子都学 — 写点小工具，也造一点新世界" width="100%">
+    <img src="assets/cover-light.webp" alt="ZERO — Starting from 0, building toward ∞." width="100%">
   </picture>
 </p>
+
+<p align="center"><sub>Starting from 0, building toward ∞.&#8194;·&#8194;从 0 开始，向 ∞ 建造。</sub></p>
 
 ## 现在
 
@@ -40,8 +42,6 @@
 
 ## English
 
-I make small tools — and, slowly, new worlds.
-
 ### Now
 
 **[Xiaojie](https://github.com/sokis/open-capripet)** is a desktop pet that lives in your macOS menu bar.
@@ -72,6 +72,6 @@ Tools need boundaries before they can be good to use. Can be turned off. Can be 
 
 ---
 
-<p align="center"><sub>创造新世界 · Creating new worlds</sub></p>
+<p align="center"><sub>ZERO · starting from 0, building toward ∞.</sub></p>
 
 <p align="right"><sub><a href="#top-cn">中文 ↑</a></sub></p>
