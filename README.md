@@ -1,3 +1,5 @@
+<p align="right"><a id="top-cn"></a><sub>中文 · <a href="#english">English ↓</a></sub></p>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/cover-dark.webp">
@@ -36,4 +38,40 @@
 
 ---
 
-<p align="center"><sub>创造新世界</sub></p>
+## English
+
+I make small tools — and, slowly, new worlds.
+
+### Now
+
+**[Xiaojie](https://github.com/sokis/open-capripet)** is a desktop pet that lives in your macOS menu bar.
+
+It keeps you company, remembers things, and occasionally has a little attitude. Pet packs are swappable, data stays local, plugins have boundaries, and AI is optional — off by default.
+
+[Website](https://sokis.github.io/open-capripet/) · [Source](https://github.com/sokis/open-capripet) · [Download](https://github.com/sokis/open-capripet/releases/latest)
+
+### Previously
+
+| Year | Project | What it is |
+|:--:|:--|:--|
+| 2025 | [**CodeLens**](https://github.com/sokis/CodeLens) | A code-search engine with semantic search and code analysis. |
+| 2016 | [**vuex-cli**](https://github.com/sokis/vuex-cli) | A CLI for quickly scaffolding Vuex / Vue apps. |
+| 2016 | [**vue-vuex-starter-kit**](https://github.com/sokis/vue-vuex-starter-kit) | A starter kit for Vue + Vuex + Vue Router apps. |
+
+<sub>[All repositories →](https://github.com/sokis?tab=repositories)</sub>
+
+### How I work
+
+> Experience is split between content and plugins; the core holds the boundary.
+
+Tools need boundaries before they can be good to use. Can be turned off. Can be replaced. Can stay on your machine. Smart is an option, not a default.
+
+### Toolbox
+
+`TypeScript` · `JavaScript` · `Python` · `Vue` · `Electron` · `Node.js`
+
+---
+
+<p align="center"><sub>创造新世界 · Creating new worlds</sub></p>
+
+<p align="right"><sub><a href="#top-cn">中文 ↑</a></sub></p>
